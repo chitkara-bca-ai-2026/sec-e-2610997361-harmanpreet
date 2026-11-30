@@ -128,7 +128,7 @@ while True:
         else:
             print("[ERROR] Student record not found.")
     elif choice == 7:
-        print("Thank you for using student Information Management System!")
+        print("Thank you for using student Information System!")
         print("Goodbye!")
         break
     else:
