@@ -72,7 +72,7 @@ while True :
                 result = multiply(a,b)
                 operation = f"{format_number(a)}*{format_number(b)}"
             elif choice == "4":
-                result= multiply(a,b)
+                result= divide(a,b)
                 operation = f"{format_number(a)}/ {format_number(b)}"
             elif choice == "5": 
                 result = modulus(a,b)
