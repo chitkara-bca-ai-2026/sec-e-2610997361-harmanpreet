@@ -4,7 +4,7 @@ def calculate_results(marks):
     return total,average
 def display_student(roll,student):
     total,average = calculate_results(student["Marks"])
-    print(f"Roll No:{roll}| Name:{student['Name']} | Marks:{student["Marks"]} | Total:{total} | Average: {average:.2f}%")
+    print(f"Roll No:{roll}| Name:{student['Name']} | Marks:{student['Marks']} | Total:{total} | Average: {average:.2f}%")
 def add_student(records , roll , name, marks):
     if roll in records:
         print("Error ! Roll Number already exists.")

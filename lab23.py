@@ -1,6 +1,6 @@
 import os 
 filename = "student_marks.txt"
-if os.path.exists(filename):
+if not os.path.exists(filename):
     with open(filename, "w") as f:
         f.write("Aman,    85\n")
         f.write("Riya,    92\n")

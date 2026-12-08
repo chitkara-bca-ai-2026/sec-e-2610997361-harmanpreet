@@ -2,8 +2,7 @@ import os
 def append_entry(filename,entry):
     with open(filename , "a") as file:
         file.write(entry + '\n')
-    print("[SUCCESS] New entry logged to", filename,
-          ".")   
+    print("[SUCCESS] New entry logged to", filename,".")   
 def display_log(filename):
     print("===========DAILY LOG BOOK===========")
     with open(filename,"r") as f:
@@ -16,12 +15,12 @@ def display_log(filename):
     print("Total Logged Entries:", len(entries))
     print("=============================================")
 filename="daily_log.txt"
-if  os.path.exists(filename): 
+if not os.path.exists(filename): 
    with open(filename , "w") as file:
     
-        file.write(" 09:00 AM - System server startup verified.\n")
-        file.write(" 10:30 AM - Morning attendance synchronized.\n")
-        file.write(" 02:15 PM - Network security patch applied.")
+        file.write("09:00 AM - System server startup verified.\n")
+        file.write("10:30 AM - Morning attendance synchronized.\n")
+        file.write("02:15 PM - Network security patch applied.")
 print("=============================================================")
 print("                      OFFICE DAILY LOG BOOK                  ")
 print("=============================================================")
